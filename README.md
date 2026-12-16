@@ -75,13 +75,13 @@ Average waiting times:
 ## Power BI Dashboards
 
 ### Main Dashboard
-![Main Dashboard](powerbi/screenshots/main-dashboard.png)
+![Main Dashboard](screenshots/main-dashboard.png)
 
 ### Product Dashboard
-![Product Dashboard](powerbi/screenshots/product-dashboard.png)
+![Product Dashboard](screenshots/product-dashboard.png)
 
 ### Individual Product Dashboard
-![Individual Product Dashboard](powerbi/screenshots/individual-product-dashboard.png)
+![Individual Product Dashboard](screenshots/individual-product-dashboard.png)
 
 ## Recommendations
 
